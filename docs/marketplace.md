@@ -1,8 +1,10 @@
-# Preparing a source-template listing
+# Sharing the free, open-source template
 
 ## Listing draft
 
 **Title:** Holographic Voice HUD — React & TypeScript UI Template  
+**Price:** Free · **License:** [MIT](../LICENSE)  
+**Source:** https://github.com/1849Harsh/jarvis-holographic-ai  
 **Category:** Web templates / dashboards / interactive interfaces  
 **Search terms:** voice UI, holographic dashboard, audio visualizer, gesture control, OLED, React
 
@@ -27,11 +29,11 @@ pnpm bundle:source
 
 To enable GitHub Actions, move the [Verify source template](verify.yml) to `.github/workflows/verify.yml` with a workflow-authorized GitHub account and commit the change. The workflow checks both the project and an extracted package. Successful non-PR runs retain the ZIP and checksum inside the `standalone-source` artifact, not a public release.
 
-## Seller review before publication
+## Release checklist
 
-- Choose a specific marketplace and confirm its licensing, support, refund and attribution requirements. Agree on buyer rights and supply the applicable terms; the repository notice alone grants no rights.
-- Clear or replace third-party branding, including the assistant name, before commercial use. Review the icon, library, font and model terms. Do not imply an official affiliation.
+- Include the MIT license and third-party notices. Link to the source repository and choose a listing that respects users' open-source rights.
+- Review third-party branding, icon, library, font and model terms. Do not imply an official affiliation.
 - Set the package version and update the changelog. Keep the listing, feature limits and actual source in sync.
 - Extract the ZIP into an empty directory. Install from the lockfile, type-check, build and follow the [manual checks](guide.md#deployment-checklist) on supported devices.
-- Capture real, permission-safe previews of the desktop, data drawer and mobile layout. Label demo values. Add screenshots, price, support contact and browser requirements to the selected storefront.
-- Upload only after the licensing and branding review. Publishing a GitHub repository does not create a marketplace listing.
+- Capture permission-safe previews of the desktop, data drawer and mobile layout. Label demo values and document browser requirements.
+- Attach the standalone ZIP and checksum to a tagged release. Publishing a GitHub repository does not create a marketplace listing.

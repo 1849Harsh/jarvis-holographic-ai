@@ -1,7 +1,7 @@
 # J.A.R.V.I.S. · Holographic HUD
 
 **React 19 · TypeScript · Tailwind CSS 4 · Vite 8**  
-Interactive desktop interface template · Version 1.0.0
+Free and open-source desktop interface template · [MIT license](LICENSE) · Version 1.0.0
 
 Explore a five-zone voice-assistant display on a true-black canvas. The interface pairs a reactive radial spectrum with a telemetry rail, tool inspector, event log and two-line transcript. Optical mirroring lets you reverse the display for a reflection setup.
 
@@ -57,6 +57,8 @@ pnpm preview
 
 Repository maintainers: `docs/marketplace.md` covers packaging and listing review. The standalone distribution leaves out repository tooling and the Figma Make integration.
 
-## Usage rights
+## License and community
 
-This repository does not grant an open-source license. See [LICENSE](LICENSE) and any separate terms supplied with your purchase. For support, use the purchase channel or the repository's private issue tracker if you have access. Do not include raw audio, camera frames or credentials in reports.
+The project is free to use, modify and redistribute under the [MIT license](LICENSE). Keep the copyright and permission notice with copies or substantial portions of the software. Third-party materials retain their [own terms](THIRD_PARTY_NOTICES.md).
+
+[Report an issue](https://github.com/1849Harsh/jarvis-holographic-ai/issues) or [contribute a change](https://github.com/1849Harsh/jarvis-holographic-ai/blob/main/CONTRIBUTING.md). Do not post raw audio, camera frames, credentials or security reports in public issues.

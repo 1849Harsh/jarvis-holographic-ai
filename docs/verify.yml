@@ -1,0 +1,42 @@
+name: Verify source
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm typecheck
+      - run: pnpm build
+      - run: pnpm bundle:source
+      - name: Verify the standalone package outside the repository
+        run: |
+          cd releases
+          sha256sum --check *.sha256
+          unzip -q *.zip -d "$RUNNER_TEMP/package"
+          cd "$RUNNER_TEMP/package/"*/
+          pnpm install --frozen-lockfile
+          pnpm typecheck
+          pnpm build
+      - uses: actions/upload-artifact@v4
+        if: github.event_name != 'pull_request'
+        with:
+          name: standalone-source
+          path: releases/*
+          if-no-files-found: error

@@ -1,0 +1,11 @@
+{
+  "title": "J.A.R.V.I.S. · Neural Interface",
+  "description": "Interactive holographic HUD demo with a radial audio display, optical mirroring and optional gesture controls.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
